@@ -1,0 +1,14 @@
+Arroz
+Feijao
+Batata
+--------------------------------------
+Eu amo comer amoras no cafe
+Numeros de "amo" na frase: 2
+Numeros da palavra "amo" na frase: 1
+A data no formato BR: 25/02/2024
+--------------------------------------
+Fruta: Uva      - Numero de letras:  3 
+Fruta: Melancia - Numero de letras:  8 
+Fruta: Abacate  - Numero de letras:  7 
+Fruta: Abacaxi  - Numero de letras:  7
+Fruta: Acerola  - Numero de letras:  7 

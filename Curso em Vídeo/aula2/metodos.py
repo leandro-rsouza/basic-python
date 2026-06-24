@@ -1,0 +1,7 @@
+print('=====VARIÁVEL=====')
+n1 = input('Digite algo: ')
+print('Número:',n1.isnumeric())
+print('Letra:',n1.isalpha())
+print('Letra ou Número:',n1.isalnum())
+print('Letra Maiúscula:',n1.isupper())
+print('Letra Minúscula:',n1.islower())

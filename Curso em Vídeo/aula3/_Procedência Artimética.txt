@@ -1,0 +1,12 @@
+Ordem de Procedência Aritmética em Python
+1º () -> Parentêses
+2º ** -> Potenciação
+3º *  -> Multiplicação
+   /  -> Divisão
+   // -> Divisão Inteira
+   %  -> Resto da Divisão
+4º +  -> Soma
+   -  -> Diminuir
+
+
+Cálculo de Raiz Quadrada -> valor**(1/2)

@@ -1,0 +1,5 @@
+print('=====DESAFIO 02=====')
+dia = input('Dia Que Você Nasceu: ')
+mes = input('Mês Que Você Nasceu: ')
+ano = input('Ano Que Você Nasceu: ')
+print(dia,'/',mes,'/',ano)
